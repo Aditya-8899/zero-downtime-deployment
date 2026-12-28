@@ -228,7 +228,8 @@ Never upload private keys, access tokens, or passwords to GitHub.
 
 If you found this project useful, please give the repository a ⭐.
 
+![Application Workflow](https://github.com/Aditya-8899/zero-downtime-deployment/blob/main/Screenshot%202026-12-28%20234529.png?raw=true)
 
 ![Application Homepage](https://github.com/Aditya-8899/zero-downtime-deployment/blob/main/image.png?raw=true)
 
-![Application Workflow](https://github.com/Aditya-8899/zero-downtime-deployment/blob/main/Screenshot%202026-12-28%20234529.png?raw=true)
+
